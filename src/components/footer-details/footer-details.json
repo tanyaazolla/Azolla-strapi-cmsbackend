@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_footer-details_footer-details",
+  "info": {
+    "displayName": "footer-details",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "changingText": {
+      "type": "json",
+      "required": true
+    }
+  }
+}

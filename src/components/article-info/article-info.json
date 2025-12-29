@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_article_info_article_infos",
+  "info": {
+    "displayName": "article-info"
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

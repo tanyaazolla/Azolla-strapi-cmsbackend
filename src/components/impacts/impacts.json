@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_impacts_impacts",
+  "info": {
+    "displayName": "impacts"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

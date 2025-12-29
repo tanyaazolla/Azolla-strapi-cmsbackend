@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_chip_chips",
+  "info": {
+    "displayName": "chip"
+  },
+  "options": {},
+  "attributes": {
+    "keypoint": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    },
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    }
+  }
+}

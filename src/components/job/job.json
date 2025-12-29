@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_job_jobs",
+  "info": {
+    "displayName": "job",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "team": {
+      "type": "string",
+      "required": true
+    },
+    "jobRoles": {
+      "displayName": "job-roles",
+      "type": "component",
+      "repeatable": true,
+      "component": "job-roles.job-roles",
+      "required": true
+    }
+  }
+}

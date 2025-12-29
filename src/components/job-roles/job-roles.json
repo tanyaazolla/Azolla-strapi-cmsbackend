@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_job_roles_job_roles",
+  "info": {
+    "displayName": "job-roles",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string",
+      "required": true
+    },
+    "link": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

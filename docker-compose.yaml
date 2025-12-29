@@ -1,0 +1,31 @@
+version: '3'
+services:
+
+  azolla-cms:
+    build:
+      dockerfile: /home/ubuntu/workspace/Azolla-Prod-Env/Production-Azolla-CMS/Dockerfile
+      context: /home/ubuntu/workspace/Azolla-Prod-Env/Production-Azolla-CMS
+    image: azolla-cms-image
+    container_name: azolla-cms-container 
+    
+    volumes:
+      - /home/ubuntu/secrets/db/.env:/azolla-cms-frontend/.env
+      - /home/ubuntu/secrets/cms:/azolla-cms-frontend/public/uploads
+
+  nginx:
+     image: nginx:latest
+     container_name: nginx-container
+     depends_on:
+      - azolla-cms
+     ports:
+       - "80:80"
+       - "443:443"
+     volumes:
+       - /home/ubuntu/workspace/Azolla-Prod-Env/nginx.conf:/etc/nginx/nginx.conf
+       - /home/ubuntu/workspace/Azolla-Prod-Env/ssl/ssl_combined.crt:/etc/nginx/ssl_combined.crt
+       - /home/ubuntu/workspace/Azolla-Prod-Env/ssl.key:/etc/nginx/ssl.key
+
+networks:
+  default:
+    external:
+      name: azolla

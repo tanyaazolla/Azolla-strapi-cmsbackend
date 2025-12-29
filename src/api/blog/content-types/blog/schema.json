@@ -1,0 +1,106 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blogs",
+  "info": {
+    "singularName": "blog",
+    "pluralName": "blogs",
+    "displayName": " Blog",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "subTitle": {
+      "type": "text",
+      "required": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "impacts": {
+      "displayName": "impacts",
+      "type": "component",
+      "repeatable": true,
+      "component": "impacts.impacts"
+    },
+    "customer": {
+      "displayName": "customer",
+      "type": "component",
+      "repeatable": false,
+      "component": "customer.customer",
+      "required": false
+    },
+    "section": {
+      "type": "component",
+      "repeatable": true,
+      "component": "section.section",
+      "required": true
+    },
+    "customerLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "slug": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "subTitle2": {
+      "type": "text"
+    },
+    "articleCardInfo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "article-info.article-info",
+      "required": false
+    },
+    "footerDetails": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer-details.footer-details",
+      "required": false
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "success-story",
+        "blog",
+        "news",
+        "FEUM&EU-ETS",
+        "alternate-fuels",
+        "innovation",
+        "case-study"
+      ],
+      "default": "blog",
+      "required": true
+    },
+    "showInHomePage": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "bannerColor": {
+      "type": "string"
+    },
+    "summaryHeader": {
+      "type": "string",
+      "required": false,
+      "default": "Summary"
+    }
+  }
+}

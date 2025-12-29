@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_openings",
+  "info": {
+    "singularName": "job-opening",
+    "pluralName": "job-openings",
+    "displayName": "Job-Opening",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "team": {
+      "type": "string",
+      "required": true
+    },
+    "jobInfo": {
+      "type": "component",
+      "repeatable": true,
+      "component": "job-roles.job-roles"
+    }
+  }
+}
